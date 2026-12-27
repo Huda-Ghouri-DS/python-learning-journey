@@ -1,0 +1,25 @@
+"""Aim: To write a Python program to calculate the sum, difference, product,
+and quotient of two numbers and explore numeric data types"""
+
+#Mathematical operations
+#creating a variable a & b
+a=10
+b=2
+add=a+b
+print(f"Addition of {a} & {b} is: {add}")
+sub=a-b
+print(f"Subtraction of {a} & {b} is: {sub}")
+mul=a*b
+print(f"Multiplication of {a} & {b} is: {mul}")
+div=a/b
+print(f"Division of {a} & {b} is: {div}")
+power=a**b
+print(f"{a} raised to {b} is: {power}")
+
+#explore numeric data types
+num1=99
+print(type(num1))
+num2=56.533257
+print(type(num2))
+num3=4+7j
+print(type(num3))
