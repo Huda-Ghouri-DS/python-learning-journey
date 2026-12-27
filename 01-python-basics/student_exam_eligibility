@@ -1,0 +1,6 @@
+marks=float(input("Enter your Marks: "))
+attendance=float(input("Enter your Attendance: "))
+if marks>=40 and attendance>=85:
+    print("The student is eligible for the exam")
+else:
+    print("The student is not eligible for the exam")
