@@ -1,0 +1,70 @@
+#Arithmetic operators
+a=int(input("Enter your Number: "))
+b=int(input("Enter your Number: "))
+print(f"Addition is {a+b}")
+print(f"Subtraction is {a-b}")
+print(f"Division float is {a/b}")
+print(f"Division floor is {a//b}")
+print(f"{a} raised to the power of {b} is {a**b}")
+print(f"Remainder is {a%b}")
+
+#Relational / Comparison Operators
+a = 10
+b = 5
+print(a == b)
+print(a != b)
+print(a > b)
+print(a < b)
+print(a>=b)
+print(a<=b)
+
+#Assignment Operators
+a = 10
+a += 5
+print(a)
+a -= 3
+print(a)
+a *= 2
+print(a)
+a/=5
+print(a)
+a//=5
+print(a)
+a**=5
+print(a)
+a%=5    
+
+#Logical Operators
+age = 20
+print(age >= 18 and age <= 60)
+
+age = 16
+print(age < 18 or age > 60)
+
+a = 10
+print(not(a > 5))
+
+#Identity Operators
+a = [1, 2, 3]
+b = a
+c = [1, 2, 3]
+
+print(a is b)
+print(b is not a)
+print(a is c)
+print(a==c)
+
+#Membership Operators
+fruits = ["apple", "banana", "mango"]
+print("apple" in fruits)
+print("orange" in fruits)
+print("pen" not in fruits)
+
+name = "Python"
+print("P" in name)
+print("z" in name)
+print("o" not in name)
+
+
+
+print(a)
